@@ -212,6 +212,9 @@ function getEvaluationBadge(evaluation) {
         'pass': '<span class="badge badge-success">Pass</span>',
         'fail': '<span class="badge badge-danger">Fail</span>',
         'not_sure': '<span class="badge badge-warning">Not Sure</span>',
+        'high': '<span class="badge badge-success">High</span>',
+        'medium': '<span class="badge badge-warning">Medium</span>',
+        'low': '<span class="badge badge-danger">Low</span>',
         'pending': '<span class="badge badge-neutral">평가 대기</span>'
     };
     return badges[evaluation] || badges.pending;

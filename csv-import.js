@@ -301,7 +301,11 @@ class CSVImporter {
             const candidate = {};
 
             Object.entries(this.columnMapping).forEach(([fieldId, csvColumn]) => {
-                candidate[fieldId] = row[csvColumn] || '';
+                let value = row[csvColumn] || '';
+                if (fieldId === 'stage') {
+                    value = this.normalizeStage(value);
+                }
+                candidate[fieldId] = value;
             });
 
             return candidate;
@@ -327,6 +331,23 @@ class CSVImporter {
 
         // Trigger refresh event
         window.dispatchEvent(new CustomEvent('candidates-updated'));
+    }
+    // Normalize stage name
+    normalizeStage(stageName) {
+        if (!stageName) return 'applied';
+
+        const map = {
+            '서류 접수': 'applied', '서류접수': 'applied', '접수': 'applied',
+            '서류 검토': 'screening', '서류검토': 'screening', '검토': 'screening',
+            '과제': 'assignment', '과제 전형': 'assignment',
+            '1차 인터뷰': 'interview1', '1차 면접': 'interview1', '직무 면접': 'interview1',
+            '2차 인터뷰': 'interview2', '2차 면접': 'interview2', '컬처 핏': 'interview2', '임원 면접': 'interview2',
+            '처우 협의': 'offer', '처우협의': 'offer', '협의': 'offer',
+            '최종 합격': 'hired', '최종합격': 'hired', '합격': 'hired', '입사': 'hired',
+            '탈락': 'rejected', '불합격': 'rejected'
+        };
+
+        return map[stageName] || map[stageName.trim()] || 'applied';
     }
 }
 

@@ -302,6 +302,7 @@ class RecruitFlowApp {
         }
 
         dataManager.bulkImport(seedData);
+        window.dispatchEvent(new CustomEvent('candidates-updated')); // Notify other components
         this.renderCurrentView();
         setTimeout(() => {
           showToast(`총 ${seedData.length}명의 데이터가 로드되었습니다.`, 'success');

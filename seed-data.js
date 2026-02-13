@@ -11,7 +11,7 @@ const seedData = [
     "manager": "Josh",
     "stage": "hired",
     "evaluation": "high",
-    "appliedDate": "2025.04~0.6",
+    "appliedDate": "2026-02-01",
     "email": "Dong-gyu Lim_0@import.local",
     "phone": "",
     "notes": ""
@@ -28,7 +28,7 @@ const seedData = [
     "manager": "",
     "stage": "hired",
     "evaluation": "high",
-    "appliedDate": "2025.04~0.6",
+    "appliedDate": "2026-02-01",
     "email": "Hyunki_1@import.local",
     "phone": "",
     "notes": ""
@@ -181,7 +181,7 @@ const seedData = [
     "manager": "Josh",
     "stage": "rejected",
     "evaluation": "medium",
-    "appliedDate": "2025.04~0.6",
+    "appliedDate": "2026-02-01",
     "email": "Liu Yang_10@import.local",
     "phone": "",
     "notes": ""
@@ -198,7 +198,7 @@ const seedData = [
     "manager": "Josh",
     "stage": "rejected",
     "evaluation": "medium",
-    "appliedDate": "2025.04~0.6",
+    "appliedDate": "2026-02-01",
     "email": "Alexandre Juan_11@import.local",
     "phone": "",
     "notes": ""
@@ -215,7 +215,7 @@ const seedData = [
     "manager": "Josh",
     "stage": "rejected",
     "evaluation": "high",
-    "appliedDate": "2025.04~0.6",
+    "appliedDate": "2026-02-01",
     "email": "Jiwook _12@import.local",
     "phone": "",
     "notes": ""
@@ -232,7 +232,7 @@ const seedData = [
     "manager": "Josh",
     "stage": "rejected",
     "evaluation": "medium",
-    "appliedDate": "2025.04~0.6",
+    "appliedDate": "2026-02-01",
     "email": "Shivani Guler_13@import.local",
     "phone": "",
     "notes": ""
@@ -249,7 +249,7 @@ const seedData = [
     "manager": "Josh",
     "stage": "rejected",
     "evaluation": "medium",
-    "appliedDate": "2025.04~0.6",
+    "appliedDate": "2026-02-01",
     "email": "Bakhtiyorjon Dadajonov_14@import.local",
     "phone": "",
     "notes": ""
@@ -266,7 +266,7 @@ const seedData = [
     "manager": "Josh",
     "stage": "rejected",
     "evaluation": "medium",
-    "appliedDate": "2025.04~0.6",
+    "appliedDate": "2026-02-01",
     "email": "Barra Harrison_15@import.local",
     "phone": "",
     "notes": ""
@@ -283,7 +283,7 @@ const seedData = [
     "manager": "Josh",
     "stage": "rejected",
     "evaluation": "medium",
-    "appliedDate": "2025.04~0.6",
+    "appliedDate": "2026-02-01",
     "email": "Joel irenge_16@import.local",
     "phone": "",
     "notes": ""
@@ -300,7 +300,7 @@ const seedData = [
     "manager": "Josh",
     "stage": "rejected",
     "evaluation": "medium",
-    "appliedDate": "2025.04~0.6",
+    "appliedDate": "2026-02-01",
     "email": "Justin Yoon_17@import.local",
     "phone": "",
     "notes": ""
@@ -317,7 +317,7 @@ const seedData = [
     "manager": "Josh",
     "stage": "rejected",
     "evaluation": "medium",
-    "appliedDate": "2025.04~0.6",
+    "appliedDate": "2026-02-01",
     "email": "Jawad Khan_18@import.local",
     "phone": "",
     "notes": ""
@@ -334,7 +334,7 @@ const seedData = [
     "manager": "Josh",
     "stage": "rejected",
     "evaluation": "medium",
-    "appliedDate": "2025.04~0.6",
+    "appliedDate": "2026-02-01",
     "email": "Hank Lee_19@import.local",
     "phone": "",
     "notes": ""
@@ -351,7 +351,7 @@ const seedData = [
     "manager": "Josh",
     "stage": "rejected",
     "evaluation": "medium",
-    "appliedDate": "2025.04~0.6",
+    "appliedDate": "2026-02-01",
     "email": "Pavel Ni_20@import.local",
     "phone": "",
     "notes": ""
@@ -368,7 +368,7 @@ const seedData = [
     "manager": "Josh",
     "stage": "rejected",
     "evaluation": "medium",
-    "appliedDate": "2025.04~0.6",
+    "appliedDate": "2026-02-01",
     "email": "Bongchan Navong_21@import.local",
     "phone": "",
     "notes": ""
@@ -385,7 +385,7 @@ const seedData = [
     "manager": "Josh",
     "stage": "rejected",
     "evaluation": "medium",
-    "appliedDate": "2025.04~0.6",
+    "appliedDate": "2026-02-01",
     "email": "Lubwama Lawrence_22@import.local",
     "phone": "",
     "notes": ""
@@ -402,7 +402,7 @@ const seedData = [
     "manager": "Josh",
     "stage": "rejected",
     "evaluation": "high",
-    "appliedDate": "2025.04~0.6",
+    "appliedDate": "2026-02-01",
     "email": "Marian Kulisch_23@import.local",
     "phone": "",
     "notes": ""
@@ -419,7 +419,7 @@ const seedData = [
     "manager": "Josh",
     "stage": "rejected",
     "evaluation": "medium",
-    "appliedDate": "2025.04~0.6",
+    "appliedDate": "2026-02-01",
     "email": "Khalimbetov Ulugbek_24@import.local",
     "phone": "",
     "notes": ""
@@ -436,7 +436,7 @@ const seedData = [
     "manager": "Josh",
     "stage": "rejected",
     "evaluation": "medium",
-    "appliedDate": "2025.04~0.6",
+    "appliedDate": "2026-02-01",
     "email": "Farhad Jan_25@import.local",
     "phone": "",
     "notes": ""
@@ -453,7 +453,7 @@ const seedData = [
     "manager": "Josh",
     "stage": "screening",
     "evaluation": "high",
-    "appliedDate": "2025.04~0.6",
+    "appliedDate": "2026-02-01",
     "email": "Xahir Kashif_26@import.local",
     "phone": "",
     "notes": "PHD IN ENGINEERING (ROBOTICS)"
@@ -470,7 +470,7 @@ const seedData = [
     "manager": "Josh",
     "stage": "rejected",
     "evaluation": ".",
-    "appliedDate": "2025.04~0.6",
+    "appliedDate": "2026-02-01",
     "email": "Victor Opaleke_27@import.local",
     "phone": "",
     "notes": "예전에 한번 거절된 사람. (25')"
@@ -487,7 +487,7 @@ const seedData = [
     "manager": "Josh",
     "stage": "applied",
     "evaluation": "low",
-    "appliedDate": "2025.04~0.6",
+    "appliedDate": "2026-02-01",
     "email": "Abdulrahman Al-Sharabati _28@import.local",
     "phone": "",
     "notes": "데이터쪽"
@@ -504,7 +504,7 @@ const seedData = [
     "manager": "Josh",
     "stage": "rejected",
     "evaluation": "low",
-    "appliedDate": "2025.04~0.6",
+    "appliedDate": "2026-02-01",
     "email": "Lucas Lima_29@import.local",
     "phone": "",
     "notes": ""
@@ -521,7 +521,7 @@ const seedData = [
     "manager": "Josh",
     "stage": "rejected",
     "evaluation": "low",
-    "appliedDate": "2025.04~0.6",
+    "appliedDate": "2026-02-01",
     "email": "UmidjonovAzizbek_30@import.local",
     "phone": "",
     "notes": ""
@@ -538,7 +538,7 @@ const seedData = [
     "manager": "Josh",
     "stage": "rejected",
     "evaluation": "low",
-    "appliedDate": "2025.04~0.6",
+    "appliedDate": "2026-02-01",
     "email": "양일리_31@import.local",
     "phone": "",
     "notes": ""
@@ -555,7 +555,7 @@ const seedData = [
     "manager": "Josh",
     "stage": "rejected",
     "evaluation": "low",
-    "appliedDate": "2025.04~0.6",
+    "appliedDate": "2026-02-01",
     "email": "Suraj Jaiswal_32@import.local",
     "phone": "",
     "notes": "IT solutions company"
@@ -572,7 +572,7 @@ const seedData = [
     "manager": "Josh",
     "stage": "rejected",
     "evaluation": "low",
-    "appliedDate": "2025.04~0.6",
+    "appliedDate": "2026-02-01",
     "email": "ALAO CHUNGHWAN_33@import.local",
     "phone": "",
     "notes": ""
@@ -589,7 +589,7 @@ const seedData = [
     "manager": "Josh",
     "stage": "applied",
     "evaluation": "medium",
-    "appliedDate": "2025.04~0.6",
+    "appliedDate": "2026-02-01",
     "email": "Amgad Nashaat_34@import.local",
     "phone": "",
     "notes": "Python Full-Stack, PyQt, Proficient in TensorFlow, PyTorch, OpenCV."
@@ -606,7 +606,7 @@ const seedData = [
     "manager": "Josh",
     "stage": "rejected",
     "evaluation": "low",
-    "appliedDate": "2025.04~0.6",
+    "appliedDate": "2026-02-01",
     "email": "Adrian Zen_35@import.local",
     "phone": "",
     "notes": ""
@@ -623,7 +623,7 @@ const seedData = [
     "manager": "Josh",
     "stage": "rejected",
     "evaluation": "low",
-    "appliedDate": "2025.04~0.6",
+    "appliedDate": "2026-02-01",
     "email": "Shivani Vipparthi_36@import.local",
     "phone": "",
     "notes": ""
@@ -640,7 +640,7 @@ const seedData = [
     "manager": "Josh",
     "stage": "rejected",
     "evaluation": "low",
-    "appliedDate": "2025.04~0.6",
+    "appliedDate": "2026-02-01",
     "email": "Holden Prine_37@import.local",
     "phone": "",
     "notes": ""
@@ -657,7 +657,7 @@ const seedData = [
     "manager": "Josh",
     "stage": "rejected",
     "evaluation": "low",
-    "appliedDate": "2025.04~0.6",
+    "appliedDate": "2026-02-01",
     "email": "Han ChunHee_38@import.local",
     "phone": "",
     "notes": ""
@@ -674,7 +674,7 @@ const seedData = [
     "manager": "Josh",
     "stage": "rejected",
     "evaluation": "low",
-    "appliedDate": "2025.04~0.6",
+    "appliedDate": "2026-02-01",
     "email": "Luke Hwang_39@import.local",
     "phone": "",
     "notes": ""
@@ -844,7 +844,7 @@ const seedData = [
     "manager": "Josh, Sam",
     "stage": "rejected",
     "evaluation": "medium",
-    "appliedDate": "2025.04~0.6",
+    "appliedDate": "2026-02-01",
     "email": "aimi asyiqin_49@import.local",
     "phone": "",
     "notes": ""
@@ -1303,7 +1303,7 @@ const seedData = [
     "manager": "Josh",
     "stage": "rejected",
     "evaluation": "medium",
-    "appliedDate": "2025.04~0.6",
+    "appliedDate": "2026-02-01",
     "email": "Nithin Rajulapati_76@import.local",
     "phone": "",
     "notes": ""
@@ -1320,7 +1320,7 @@ const seedData = [
     "manager": "Josh",
     "stage": "rejected",
     "evaluation": "medium",
-    "appliedDate": "2025.04~0.6",
+    "appliedDate": "2026-02-01",
     "email": "TrinhPham_77@import.local",
     "phone": "",
     "notes": ""
@@ -1337,7 +1337,7 @@ const seedData = [
     "manager": "Josh",
     "stage": "rejected",
     "evaluation": "medium",
-    "appliedDate": "2025.04~0.6",
+    "appliedDate": "2026-02-01",
     "email": "Yertayev Arman_78@import.local",
     "phone": "",
     "notes": ""
@@ -1354,7 +1354,7 @@ const seedData = [
     "manager": "Josh",
     "stage": "rejected",
     "evaluation": "high",
-    "appliedDate": "2025.04~0.6",
+    "appliedDate": "2026-02-01",
     "email": "Axel Gedeon Mengara_79@import.local",
     "phone": "",
     "notes": ""
@@ -1371,7 +1371,7 @@ const seedData = [
     "manager": "Josh",
     "stage": "rejected",
     "evaluation": "medium",
-    "appliedDate": "2025.04~0.6",
+    "appliedDate": "2026-02-01",
     "email": "Sahadev Poudel_80@import.local",
     "phone": "",
     "notes": ""
@@ -1388,7 +1388,7 @@ const seedData = [
     "manager": "Josh",
     "stage": "rejected",
     "evaluation": "medium",
-    "appliedDate": "2025.04~0.6",
+    "appliedDate": "2026-02-01",
     "email": "Ranjit Singh_81@import.local",
     "phone": "",
     "notes": ""
@@ -1405,7 +1405,7 @@ const seedData = [
     "manager": "Josh",
     "stage": "rejected",
     "evaluation": "medium",
-    "appliedDate": "2025.04~0.6",
+    "appliedDate": "2026-02-01",
     "email": "Abir Das_82@import.local",
     "phone": "",
     "notes": ""
@@ -1422,7 +1422,7 @@ const seedData = [
     "manager": "Josh",
     "stage": "rejected",
     "evaluation": "medium",
-    "appliedDate": "2025.04~0.6",
+    "appliedDate": "2026-02-01",
     "email": "이양호_83@import.local",
     "phone": "",
     "notes": ""
@@ -1439,7 +1439,7 @@ const seedData = [
     "manager": "Josh",
     "stage": "rejected",
     "evaluation": "medium",
-    "appliedDate": "2025.04~0.6",
+    "appliedDate": "2026-02-01",
     "email": "Sangseung Lee_84@import.local",
     "phone": "",
     "notes": ""
@@ -1456,7 +1456,7 @@ const seedData = [
     "manager": "Josh",
     "stage": "rejected",
     "evaluation": "medium",
-    "appliedDate": "2025.04~0.6",
+    "appliedDate": "2026-02-01",
     "email": "Fransisca Celia Kartamihardja_85@import.local",
     "phone": "",
     "notes": ""
@@ -1473,7 +1473,7 @@ const seedData = [
     "manager": "Josh",
     "stage": "rejected",
     "evaluation": "medium",
-    "appliedDate": "2025.04~0.6",
+    "appliedDate": "2026-02-01",
     "email": "Fola Ogundero_86@import.local",
     "phone": "",
     "notes": ""
@@ -1490,7 +1490,7 @@ const seedData = [
     "manager": "Josh",
     "stage": "rejected",
     "evaluation": "medium",
-    "appliedDate": "2025.04~0.6",
+    "appliedDate": "2026-02-01",
     "email": "Arman Yertayev_87@import.local",
     "phone": "",
     "notes": ""
@@ -1507,7 +1507,7 @@ const seedData = [
     "manager": "Josh",
     "stage": "rejected",
     "evaluation": "high",
-    "appliedDate": "2025.04~0.6",
+    "appliedDate": "2026-02-01",
     "email": "Ricardo Quinteiro_88@import.local",
     "phone": "",
     "notes": ""
@@ -1524,7 +1524,7 @@ const seedData = [
     "manager": "Josh",
     "stage": "rejected",
     "evaluation": "medium",
-    "appliedDate": "2025.04~0.6",
+    "appliedDate": "2026-02-01",
     "email": "Catarine de Castilho Hoch_89@import.local",
     "phone": "",
     "notes": ""
@@ -1541,7 +1541,7 @@ const seedData = [
     "manager": "Josh",
     "stage": "rejected",
     "evaluation": "medium",
-    "appliedDate": "2025.04~0.6",
+    "appliedDate": "2026-02-01",
     "email": "Duke Zacaharia_90@import.local",
     "phone": "",
     "notes": ""
@@ -1558,7 +1558,7 @@ const seedData = [
     "manager": "Josh",
     "stage": "rejected",
     "evaluation": "medium",
-    "appliedDate": "2025.04~0.6",
+    "appliedDate": "2026-02-01",
     "email": "Javokhir Tursunov_91@import.local",
     "phone": "",
     "notes": ""
@@ -1575,7 +1575,7 @@ const seedData = [
     "manager": "Josh",
     "stage": "rejected",
     "evaluation": "medium",
-    "appliedDate": "2025.04~0.6",
+    "appliedDate": "2026-02-01",
     "email": "Ali Hassan_92@import.local",
     "phone": "",
     "notes": ""
@@ -1592,7 +1592,7 @@ const seedData = [
     "manager": "Josh",
     "stage": "rejected",
     "evaluation": "low",
-    "appliedDate": "2025.04~0.6",
+    "appliedDate": "2026-02-01",
     "email": "Mirah Rusdy_93@import.local",
     "phone": "",
     "notes": ""
@@ -1609,7 +1609,7 @@ const seedData = [
     "manager": "Josh",
     "stage": "rejected",
     "evaluation": "medium",
-    "appliedDate": "2025.04~0.6",
+    "appliedDate": "2026-02-01",
     "email": "Teshager Hailemariam Moges_94@import.local",
     "phone": "",
     "notes": ""
@@ -1626,7 +1626,7 @@ const seedData = [
     "manager": "Josh",
     "stage": "rejected",
     "evaluation": "medium",
-    "appliedDate": "2025.04~0.6",
+    "appliedDate": "2026-02-01",
     "email": "Turabayev Azizbek_95@import.local",
     "phone": "",
     "notes": ""
@@ -1643,7 +1643,7 @@ const seedData = [
     "manager": "Josh",
     "stage": "rejected",
     "evaluation": "medium",
-    "appliedDate": "2025.04~0.6",
+    "appliedDate": "2026-02-01",
     "email": "Muhammed Salman Rafique_96@import.local",
     "phone": "",
     "notes": ""
@@ -1660,7 +1660,7 @@ const seedData = [
     "manager": "Josh",
     "stage": "hired",
     "evaluation": "high",
-    "appliedDate": "2025.04~0.6",
+    "appliedDate": "2026-02-01",
     "email": "Kunjoo Park_97@import.local",
     "phone": "",
     "notes": ""
@@ -1677,7 +1677,7 @@ const seedData = [
     "manager": "Josh",
     "stage": "rejected",
     "evaluation": "medium",
-    "appliedDate": "2025.04~0.6",
+    "appliedDate": "2026-02-01",
     "email": "Sravan Kumar_98@import.local",
     "phone": "",
     "notes": ""
@@ -1694,7 +1694,7 @@ const seedData = [
     "manager": "Josh",
     "stage": "rejected",
     "evaluation": "medium",
-    "appliedDate": "2025.04~0.6",
+    "appliedDate": "2026-02-01",
     "email": "Jaesung Huh_99@import.local",
     "phone": "",
     "notes": ""
@@ -1830,7 +1830,7 @@ const seedData = [
     "manager": "Josh",
     "stage": "rejected",
     "evaluation": "medium",
-    "appliedDate": "2025.04~0.6",
+    "appliedDate": "2026-02-01",
     "email": "안서기_107@import.local",
     "phone": "",
     "notes": ""
@@ -1847,7 +1847,7 @@ const seedData = [
     "manager": "Josh",
     "stage": "hired",
     "evaluation": "high",
-    "appliedDate": "2025.04~0.6",
+    "appliedDate": "2026-02-01",
     "email": "Ashish Kumar_108@import.local",
     "phone": "",
     "notes": ""
@@ -1864,7 +1864,7 @@ const seedData = [
     "manager": "Josh",
     "stage": "rejected",
     "evaluation": "medium",
-    "appliedDate": "2025.04~0.6",
+    "appliedDate": "2026-02-01",
     "email": "Brian Shin_109@import.local",
     "phone": "",
     "notes": ""
@@ -1881,7 +1881,7 @@ const seedData = [
     "manager": "Josh",
     "stage": "rejected",
     "evaluation": "medium",
-    "appliedDate": "2025.04~0.6",
+    "appliedDate": "2026-02-01",
     "email": "Tshibang A Kalend Patrick_110@import.local",
     "phone": "",
     "notes": ""
@@ -1898,7 +1898,7 @@ const seedData = [
     "manager": "Josh",
     "stage": "rejected",
     "evaluation": "medium",
-    "appliedDate": "2025.04~0.6",
+    "appliedDate": "2026-02-01",
     "email": "Rizwan Ahmed_111@import.local",
     "phone": "",
     "notes": ""
@@ -2238,7 +2238,7 @@ const seedData = [
     "manager": "Dk,Sam",
     "stage": "hired",
     "evaluation": "high",
-    "appliedDate": "2025.04~0.6",
+    "appliedDate": "2026-02-01",
     "email": "전병찬 대위_131@import.local",
     "phone": "",
     "notes": ""
@@ -2255,7 +2255,7 @@ const seedData = [
     "manager": "Josh",
     "stage": "rejected",
     "evaluation": "medium",
-    "appliedDate": "2025.04~0.6",
+    "appliedDate": "2026-02-01",
     "email": "관호남_132@import.local",
     "phone": "",
     "notes": ""
