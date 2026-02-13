@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="RecruitFlow - 지원자 관리 및 채용 프로세스 최적화 툴">
+  <meta name="keywords" content="채용, 리크루팅, 지원자 관리, ATS, 인사">
+  <title>RecruitFlow - 채용 관리 시스템</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="pipeline-board.css">
+</head>
+
+<body>
+  <!-- Header -->
+  <header class="header">
+    <div class="container">
+      <div class="header-content">
+        <h1 class="logo">RecruitFlow</h1>
+        <nav class="nav">
+          <a href="#" class="nav-link active" data-view="pipeline">파이프라인</a>
+          <a href="#" class="nav-link" data-view="candidates">지원자 목록</a>
+          <a href="#" class="nav-link" data-view="analytics">분석</a>
+        </nav>
+        <div class="flex gap-md">
+          <button class="btn btn-secondary" id="export-btn">
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path
+                d="M14 10v2.667A1.333 1.333 0 0112.667 14H3.333A1.333 1.333 0 012 12.667V10M11.333 5.333L8 2m0 0L4.667 5.333M8 2v8"
+                stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+            내보내기
+          </button>
+          <button class="btn btn-primary" id="import-csv-btn">
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path
+                d="M14 10v2.667A1.333 1.333 0 0112.667 14H3.333A1.333 1.333 0 012 12.667V10M4.667 6.667L8 10m0 0l3.333-3.333M8 10V2"
+                stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+            CSV 업로드
+          </button>
+          <button class="btn btn-primary" id="add-candidate-btn" style="background: var(--gradient-accent);">
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M8 3.333v9.334M3.333 8h9.334" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                stroke-linejoin="round" />
+            </svg>
+            지원자 추가
+          </button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main class="main-content">
+    <div class="container">
+      <!-- Pipeline View -->
+      <div id="pipeline-view" class="view-container">
+        <div class="view-header mb-xl">
+          <h2>채용 파이프라인</h2>
+          <p class="text-secondary">드래그 앤 드롭으로 지원자의 단계를 변경하세요</p>
+        </div>
+
+        <!-- Pipeline Summary -->
+        <div id="pipeline-summary" class="mb-lg"
+          style="display: flex; gap: var(--space-md); overflow-x: auto; padding-bottom: var(--space-xs);">
+          <!-- Summary items rendered by JS -->
+        </div>
+
+        <div id="pipeline-board" class="pipeline-board">
+          <!-- Pipeline stages will be rendered here -->
+        </div>
+      </div>
+
+      <!-- Candidates List View -->
+      <div id="candidates-view" class="view-container hidden">
+        <div class="view-header mb-xl">
+          <div class="flex justify-between items-center">
+            <div>
+              <h2>전체 지원자</h2>
+              <p class="text-secondary">모든 지원자를 한눈에 확인하세요</p>
+            </div>
+            <div class="flex gap-md">
+              <input type="search" class="input" placeholder="이름, 이메일로 검색..." id="search-input" style="width: 300px;">
+              <select class="input select" id="filter-stage">
+                <option value="">전체 단계</option>
+                <option value="applied">서류 접수</option>
+                <option value="screening">서류 검토</option>
+                <option value="assignment">과제</option>
+                <option value="interview1">1차 인터뷰</option>
+                <option value="interview2">2차 인터뷰</option>
+                <option value="offer">처우 협의</option>
+                <option value="hired">최종 합격</option>
+                <option value="rejected">탈락</option>
+              </select>
+            </div>
+          </div>
+        </div>
+        <div id="candidates-list">
+          <!-- Candidates table will be rendered here -->
+        </div>
+      </div>
+
+      <!-- Analytics View -->
+      <div id="analytics-view" class="view-container hidden">
+        <div class="view-header mb-xl">
+          <h2>채용 분석</h2>
+          <p class="text-secondary">채용 프로세스의 주요 지표를 확인하세요</p>
+        </div>
+        <div id="analytics-dashboard">
+          <!-- Analytics will be rendered here -->
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- CSV Import Modal -->
+  <div id="csv-modal" class="modal-overlay">
+    <div class="modal" style="max-width: 800px;">
+      <div class="modal-header">
+        <h3 class="modal-title">CSV 파일 업로드</h3>
+        <button class="modal-close" id="close-csv-modal">&times;</button>
+      </div>
+      <div class="modal-body">
+        <div id="csv-upload-step" class="csv-step">
+          <div class="upload-area" id="upload-area">
+            <svg width="48" height="48" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M42 30v8a4 4 0 01-4 4H10a4 4 0 01-4-4v-8M34 16L24 6m0 0L14 16m10-10v24" stroke="currentColor"
+                stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+            <h4>CSV 파일을 드래그하거나 클릭하여 선택하세요</h4>
+            <p class="text-secondary text-sm">지원자 데이터가 포함된 CSV 파일</p>
+            <input type="file" id="csv-file-input" accept=".csv" class="hidden">
+            <button class="btn btn-primary mt-md" id="select-file-btn">파일 선택</button>
+          </div>
+        </div>
+
+        <div id="csv-mapping-step" class="csv-step hidden">
+          <h4 class="mb-md">컬럼 매핑</h4>
+          <p class="text-secondary mb-lg">CSV 파일의 각 컬럼을 시스템 필드와 매핑하세요</p>
+          <div id="column-mapping">
+            <!-- Column mapping will be rendered here -->
+          </div>
+          <div class="flex gap-md mt-xl">
+            <button class="btn btn-secondary" id="back-to-upload-btn">이전</button>
+            <button class="btn btn-primary" id="preview-data-btn">데이터 미리보기</button>
+          </div>
+        </div>
+
+        <div id="csv-preview-step" class="csv-step hidden">
+          <h4 class="mb-md">데이터 미리보기</h4>
+          <p class="text-secondary mb-lg">업로드할 데이터를 확인하세요</p>
+          <div id="preview-container" style="max-height: 400px; overflow-y: auto;">
+            <!-- Preview table will be rendered here -->
+          </div>
+          <div class="mt-lg">
+            <label class="flex items-center gap-sm">
+              <input type="checkbox" id="skip-duplicates" checked>
+              <span class="text-sm">중복된 이메일/연락처가 있는 경우 건너뛰기</span>
+            </label>
+          </div>
+          <div class="flex gap-md mt-xl">
+            <button class="btn btn-secondary" id="back-to-mapping-btn">이전</button>
+            <button class="btn btn-primary" id="import-data-btn">
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path
+                  d="M13.333 7.333v5.334a1.333 1.333 0 01-1.333 1.333H4a1.333 1.333 0 01-1.333-1.333V7.333M10.667 4L8 1.333M8 1.333L5.333 4M8 1.333v8"
+                  stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+              데이터 가져오기
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Candidate Detail Modal -->
+  <div id="candidate-modal" class="modal-overlay">
+    <div class="modal" style="max-width: 900px;">
+      <div class="modal-header">
+        <h3 class="modal-title" id="candidate-name">지원자 상세</h3>
+        <button class="modal-close" id="close-candidate-modal">&times;</button>
+      </div>
+      <div class="modal-body" id="candidate-detail-content">
+        <!-- Candidate details will be rendered here -->
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div id="toast-container" style="position: fixed; top: 20px; right: 20px; z-index: 3000;">
+    <!-- Toast notifications will appear here -->
+  </div>
+
+  <!-- Scripts -->
+  <script src="utils.js"></script>
+  <script src="data-manager.js"></script>
+  <script src="csv-import.js"></script>
+  <script src="pipeline-board.js"></script>
+  <script src="candidate-detail.js"></script>
+  <script src="activity-log.js"></script>
+  <script src="seed-data.js"></script>
+  <script src="app.js"></script>
+</body>
+
+</html>
